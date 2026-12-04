@@ -491,6 +491,31 @@ h1 {
   font-weight: 600;
 }
 
+.learning-reflection {
+  margin-top: 18px;
+  padding: 21px 22px;
+  border: 1px solid rgba(182, 228, 255, 0.13);
+  border-radius: 13px;
+  background: rgba(7, 26, 44, 0.28);
+}
+
+.learning-reflection + .learning-reflection {
+  margin-top: 12px;
+}
+
+.learning-reflection-copy {
+  display: grid;
+  gap: 10px;
+}
+
+.learning-reflection-copy p,
+.learning-reflection > .placeholder-copy {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
 .takeaway-grid {
   margin-top: 18px;
   display: grid;

@@ -511,9 +511,18 @@ h1 {
 .learning-reflection-copy p,
 .learning-reflection > .placeholder-copy {
   margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
   color: var(--muted);
   font-size: 0.92rem;
   line-height: 1.75;
+  background: rgba(130, 201, 242, 0.045);
+}
+
+.learning-reflection > .learning-summary {
+  max-width: none;
+  width: 100%;
 }
 
 .takeaway-grid {

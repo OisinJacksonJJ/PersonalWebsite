@@ -551,6 +551,187 @@ h1 {
   font-size: 0.84rem;
 }
 
+.hackathon-reflection {
+  margin-top: 32px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.hackathon-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.hackathon-heading .eyebrow {
+  margin-bottom: 5px;
+}
+
+.hackathon-heading h3 {
+  margin-bottom: 0;
+  font-size: 1.25rem;
+}
+
+.hackathon-tag {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  padding: 6px 10px;
+  border: 1px solid rgba(245, 202, 121, 0.32);
+  border-radius: 999px;
+  color: var(--sun);
+  background: rgba(245, 202, 121, 0.07);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hackathon-prompts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.hackathon-prompts article {
+  position: relative;
+  min-height: 150px;
+  padding: 18px 16px 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(130, 201, 242, 0.045);
+}
+
+.hackathon-prompts article > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--sun);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hackathon-prompts h4,
+.hackathon-project h4 {
+  margin: 0 0 7px;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.hackathon-prompts p,
+.hackathon-project p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.hackathon-project {
+  margin: 18px 0 14px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: start;
+  gap: 18px;
+  border-left: 2px solid var(--sun);
+  border-radius: 0 10px 10px 0;
+  background: rgba(245, 202, 121, 0.055);
+}
+
+.hackathon-project .eyebrow {
+  margin-bottom: 4px;
+  color: var(--sun);
+}
+
+.hackathon-flow {
+  margin: 14px 0 20px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  counter-reset: hackathon-step;
+}
+
+.hackathon-flow li {
+  position: relative;
+  padding: 12px 16px 12px 46px;
+  border-right: 1px solid var(--line);
+  counter-increment: hackathon-step;
+}
+
+.hackathon-flow li:first-child {
+  padding-left: 46px;
+}
+
+.hackathon-flow li:last-child {
+  border-right: 0;
+}
+
+.hackathon-flow li::before {
+  position: absolute;
+  left: 12px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(182, 228, 255, 0.28);
+  border-radius: 50%;
+  color: var(--sky-bright);
+  content: counter(hackathon-step);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.hackathon-flow strong,
+.hackathon-flow span {
+  display: block;
+}
+
+.hackathon-flow strong {
+  margin-bottom: 3px;
+  color: var(--sky-bright);
+  font-size: 0.82rem;
+}
+
+.hackathon-flow span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.hackathon-outcome {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.hackathon-outcome > div {
+  padding: 14px 15px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(7, 26, 44, 0.32);
+}
+
+.outcome-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--sky);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hackathon-outcome p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
 .action-list {
   display: grid;
   gap: 9px;
@@ -664,6 +845,30 @@ h1 {
   .takeaway-grid,
   .event-list {
     grid-template-columns: 1fr;
+  }
+
+  .hackathon-prompts,
+  .hackathon-outcome {
+    grid-template-columns: 1fr;
+  }
+
+  .hackathon-project {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .hackathon-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .hackathon-flow li,
+  .hackathon-flow li:first-child {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hackathon-flow li:last-child {
+    border-bottom: 0;
   }
 
   .contact-panel {

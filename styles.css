@@ -12,7 +12,7 @@
   --sky-bright: #b6e4ff;
   --sun: #f5ca79;
   --text: #eff8ff;
-  --muted: #a9bfd0;
+  --muted: #c6d9e8;
   --line: rgba(182, 228, 255, 0.16);
   --content-width: 1080px;
 }
@@ -745,6 +745,178 @@ h1 {
   content: "→";
 }
 
+.personal-goal-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding-left: 2rem;
+  color: var(--muted);
+}
+
+.personal-goal-list li {
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(130, 201, 242, 0.045);
+}
+
+.personal-goal-list li::marker {
+  color: var(--sky);
+  font-weight: 700;
+}
+
+/* Personal Life gets a more editorial layout while keeping the shared site theme. */
+.personal-page-intro {
+  position: relative;
+  padding-bottom: 48px;
+}
+
+.personal-page-intro::after {
+  width: 120px;
+  height: 2px;
+  display: block;
+  margin-top: 30px;
+  background: linear-gradient(90deg, var(--sky), transparent);
+  content: "";
+}
+
+.personal-stories {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.personal-stories .story-card {
+  position: relative;
+  overflow: hidden;
+  padding: 29px;
+  border-color: rgba(182, 228, 255, 0.2);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(130, 201, 242, 0.1), transparent 45%),
+    linear-gradient(145deg, rgba(16, 47, 74, 0.92), rgba(9, 33, 54, 0.88));
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.12);
+}
+
+.personal-stories .story-card::before {
+  position: absolute;
+  top: 0;
+  left: 29px;
+  width: 58px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--sky), transparent);
+  content: "";
+}
+
+.personal-stories .story-card:nth-child(2)::before {
+  background: linear-gradient(90deg, var(--sun), transparent);
+}
+
+.personal-stories .story-card:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.personal-stories .story-card > .placeholder-copy {
+  max-width: none;
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+.personal-stories .story-card > .placeholder-copy + .placeholder-copy {
+  margin-top: 16px;
+}
+
+.personal-stories .hobby-intro {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.hobby-list {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hobby-item {
+  min-width: 0;
+  min-height: 112px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(120px, 34%);
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(130, 201, 242, 0.045);
+}
+
+.hobby-copy {
+  min-width: 0;
+  padding-left: 8px;
+}
+
+.hobby-item h3 {
+  margin: 0;
+  color: var(--sky-bright);
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.hobby-item p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.hobby-item img {
+  width: 100%;
+  height: 190px;
+  display: block;
+  border: 1px solid rgba(182, 228, 255, 0.2);
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--deep-blue);
+}
+
+.hobby-item:first-child img {
+  object-fit: contain;
+}
+
+.personal-stories .personal-goal-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: personal-goal;
+}
+
+.personal-stories .personal-goal-list li {
+  position: relative;
+  min-height: 100%;
+  padding: 52px 17px 18px;
+  line-height: 1.7;
+  background: rgba(130, 201, 242, 0.06);
+  counter-increment: personal-goal;
+}
+
+.personal-stories .personal-goal-list li::before {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(182, 228, 255, 0.32);
+  border-radius: 50%;
+  color: var(--sky-bright);
+  content: counter(personal-goal, decimal-leading-zero);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
 .reference-card {
   display: flex;
   align-items: center;
@@ -835,6 +1007,22 @@ h1 {
     grid-template-columns: 1fr;
   }
 
+  .personal-stories {
+    grid-template-columns: 1fr;
+  }
+
+  .personal-stories .story-card:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .personal-stories .personal-goal-list {
+    grid-template-columns: 1fr;
+  }
+
+  .hobby-item {
+    grid-template-columns: minmax(0, 1fr) minmax(120px, 32%);
+  }
+
   .takeaway-grid,
   .event-list {
     grid-template-columns: 1fr;
@@ -862,6 +1050,10 @@ h1 {
 
   .topic-gallery img {
     height: 150px;
+  }
+
+  .hobby-item img {
+    height: 160px;
   }
 
   .hero {

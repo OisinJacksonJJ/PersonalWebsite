@@ -194,52 +194,13 @@ a:focus-visible {
   gap: 64px;
 }
 
-.portrait-placeholder {
-  position: relative;
+.profile-photo {
   width: min(100%, 340px);
-  min-height: 330px;
+  height: auto;
+  display: block;
   justify-self: end;
-  overflow: hidden;
-  border: 1px dashed rgba(182, 228, 255, 0.38);
+  border: 1px solid rgba(182, 228, 255, 0.38);
   border-radius: 22px;
-  background:
-    radial-gradient(ellipse at 50% 35%, rgba(130, 201, 242, 0.22), transparent 50%),
-    linear-gradient(150deg, rgba(21, 58, 88, 0.85), rgba(9, 33, 54, 0.9));
-}
-
-.portrait-head {
-  position: absolute;
-  top: 66px;
-  left: 50%;
-  width: 88px;
-  height: 88px;
-  border: 1px solid rgba(182, 228, 255, 0.32);
-  border-radius: 50%;
-  background: linear-gradient(145deg, rgba(182, 228, 255, 0.55), rgba(130, 201, 242, 0.2));
-  transform: translateX(-50%);
-}
-
-.portrait-shoulders {
-  position: absolute;
-  bottom: 57px;
-  left: 50%;
-  width: 190px;
-  height: 130px;
-  border: 1px solid rgba(182, 228, 255, 0.28);
-  border-radius: 100px 100px 22px 22px;
-  background: linear-gradient(145deg, rgba(182, 228, 255, 0.38), rgba(130, 201, 242, 0.12));
-  transform: translateX(-50%);
-}
-
-.portrait-caption {
-  position: absolute;
-  right: 12px;
-  bottom: 17px;
-  left: 12px;
-  color: var(--muted);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  text-align: center;
 }
 
 .eyebrow {
@@ -824,6 +785,36 @@ h1 {
   margin-top: 16px;
 }
 
+.wrestling-group-photo {
+  margin: 16px 0;
+}
+
+.wrestling-group-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(182, 228, 255, 0.2);
+  border-radius: 10px;
+}
+
+.library-photo {
+  margin: 16px 0;
+}
+
+.library-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(182, 228, 255, 0.2);
+  border-radius: 10px;
+}
+
+.library-photo figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .personal-stories .hobby-intro {
   margin-top: 24px;
   padding-top: 18px;
@@ -999,7 +990,7 @@ h1 {
     gap: 36px;
   }
 
-  .portrait-placeholder {
+  .profile-photo {
     justify-self: center;
   }
 

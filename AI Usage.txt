@@ -1,0 +1,9 @@
+AI was used for the following sections of this website:
+-The majority of the code itself to set up the website and it's theme
+-A critique of the phrasing of words 
+-The tool used for this project was VSCode copilot
+
+AI was not used for the following:
+-The text of the website, as it was handwritten by myself to represent myself
+-Any images to my knowledge were not AI generated, they were collected or taken by myself
+-The structure of the website, while AI was used to create the website, I had a planned structure for how I wanted it to look

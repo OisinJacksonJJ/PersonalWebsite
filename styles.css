@@ -815,6 +815,37 @@ h1 {
   font-size: 0.8rem;
 }
 
+.library-completion-evidence {
+  max-width: 900px;
+  margin: 20px auto 0;
+  overflow: hidden;
+  border: 1px solid rgba(182, 228, 255, 0.22);
+  border-radius: 16px;
+  background: rgba(7, 26, 44, 0.45);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.library-completion-evidence img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.community-chess-image {
+  max-width: 520px;
+  margin: 20px auto 0;
+  overflow: hidden;
+  border: 1px solid rgba(182, 228, 255, 0.22);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.community-chess-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .personal-stories .hobby-intro {
   margin-top: 24px;
   padding-top: 18px;
